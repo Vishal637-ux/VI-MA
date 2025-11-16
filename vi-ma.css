@@ -1,0 +1,160 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'poppins' , sans-serif;
+
+
+}
+
+
+body{
+ line-heght:1.6;
+ color:#333;
+ background-color:#fff;
+
+
+}
+
+
+
+/*  navigation  */
+
+   .navbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding: 20px 50px;
+background-color: #2e8b57;
+  color: #fff;
+
+
+
+}
+
+.logo{
+    font-size:1.8rem;
+    font-weight:bold;
+
+}
+
+
+
+
+.logo span{
+
+    color:#ffd700;
+}
+
+
+.nav-links{
+    display:flex;
+
+}
+.nav-links li{
+    margin-left:20px;
+
+}
+
+.nav-links a{
+    color:#fef9f9;
+
+    font-weight:500px;
+
+     transition:color 0.3s;
+
+
+}
+
+
+.nav-links a:hover{
+
+    color: #ffd700;
+}
+
+
+
+/* hero section  */
+
+.hero{
+
+  background:url('https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=1400&q=60')
+
+     center/cover no-repeat;
+     height:90vh;
+     display:flex;
+     align-items:center;
+     justify-content:center;
+       color: white;
+
+
+
+}
+
+.hero-content  h1{
+font-size: 3rem;
+  margin-bottom: 10px;
+
+
+
+
+}
+
+
+.hero-content p{
+
+font-size:1.3rem;
+
+margin-bottom:20px;
+
+
+}
+
+
+.btn{
+
+ background-color:#0c160f;
+ color: #18d369;
+ border-radius:25px;
+ text-decoration: none;
+font-weight: bold;
+transition: background-color 0.3s;
+}
+
+
+.btn:hover{
+
+background-color: #fff;
+
+}
+
+
+/*  product section */
+
+
+
+.products  {
+
+padding: 60px 20px;
+text-align: center;
+  background-color: #f9f9f9;
+
+}
+
+.products h2 {
+  font-size: 2.2rem;
+  color: #2e8b57;
+  margin-bottom: 40px;
+}
+
+
+.product-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    
+}
+
+
+
